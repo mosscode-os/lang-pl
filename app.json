@@ -1,0 +1,13 @@
+{
+  "id": "org.mosscode.lang-pl",
+  "type": "lang",
+  "lang": "pl",
+  "lang_name": "Polski",
+  "name": "Polnisch",
+  "version": "1.0.0",
+  "os_min": "0.14",
+  "category": "Sprachen",
+  "description": "Polnische Texte für das OS und alle eigenen Apps, mit Schrift für ą, ć, ę, ł, ń, ś, ź, ż.",
+  "i18n": {"en": {"name": "Polish", "description": "Polish texts for the OS and all own apps, with a font for ą, ć, ę, ł, ń, ś, ź, ż."},
+           "pl": {"name": "Polski", "description": "Polskie teksty dla systemu i wszystkich aplikacji Mosscode."}}
+}
