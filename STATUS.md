@@ -1,7 +1,7 @@
 # STATUS – Sprachpaket Polnisch (`org.mosscode.lang-pl`)
 
 ## Aktueller Stand
-- Version 1.1.0 (für Mosscode 0.27.0/0.28.0, Gate-ABI 0.14): alle 584 Texte von OS, eingebauten Apps und Store-Apps (Stand 30.11.2026, mit der Tastatur-Auswahl aus OS 0.28.0); schlägt das Tastaturlayout `pl` vor (Paket `kbd-pl`), das beim Wechsel auf die Sprache angeschaltet wird, wenn es installiert ist; Zusatzschriften für ą, ć, ę, ł, ń, ś, ź, ż (auch groß).
+- Version 1.2.0 (für Mosscode 0.27.0 bis 0.29.0, Gate-ABI 0.14): alle 625 Texte (mit dem Gerätetest aus OS 0.29.0) von OS, eingebauten Apps und Store-Apps (Stand 30.11.2026, mit der Tastatur-Auswahl aus OS 0.28.0); schlägt das Tastaturlayout `pl` vor (Paket `kbd-pl`), das beim Wechsel auf die Sprache angeschaltet wird, wenn es installiert ist; Zusatzschriften für ą, ć, ę, ł, ń, ś, ź, ż (auch groß).
 
 ## Offene Aufgaben
 - Von Muttersprachlern gegenlesen lassen (Übersetzung maschinell erstellt).
