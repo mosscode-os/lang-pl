@@ -653,3 +653,23 @@ system=Mosscode {1} · gate ABI {2} · działa od {3} min
 log=Dziennik akumulatora
 log.hint=Co minutę zapisuje czas pracy, napięcie i ładowanie w akku.csv w folderze danych aplikacji (działa dalej w tle).
 log.count={1} wpisów w akku.csv
+
+[os.mosscode.reader]
+title=Czytnik
+books=Książki
+nobooks=Brak książek. Umieść pliki EPUB lub tekstowe (.epub, .txt) w folderze „books” na karcie SD.
+nocard=Brak karty SD. Książki trafiają do folderu „books” na karcie.
+hint=Dotknij z prawej, by przewrócić stronę, z lewej, by wrócić, u góry, by otworzyć menu. Długie naciśnięcie prowadzi do ekranu głównego.
+new=nowa
+read=przeczytano {1} %
+continue=Czytaj dalej
+library=Lista książek
+size=Rozmiar tekstu
+sizes=Mały|Średni|Duży|Bardzo duży
+contents=Spis treści
+setting=Składanie rozdziału …
+opening=Otwieranie książki …
+unreadable=Nie można otworzyć „{1}” ({2}).
+drm=„{1}” jest zabezpieczona przed kopiowaniem (DRM) i nie da się jej przeczytać.
+empty=Książka nie zawiera tekstu.
+footer={1} / {2} · {3} %
