@@ -2,7 +2,7 @@
 
 Übersetzt die Oberfläche von [Mosscode](https://github.com/mosscode-os/mosscode) ins Polnische: Startbildschirm, Statusleiste, Datum, Mitteilungen, die eingebauten Apps (Einstellungen, Uhr, Hallo, Notizen, Store, MeshCore) und die Store-Apps Zähler, Leser, Funkbuch und 40C3_Namebadge. Braucht Mosscode ab Gate-ABI 0.14 (OS 0.27.0).
 
-Nach der Installation aus dem Store steht „Polski“ in den Einstellungen unter „Sprache“. Texte, die das Paket nicht kennt, erscheinen auf Englisch.
+Nach der Installation aus dem Store steht „Polski“ in den Einstellungen unter „Sprache“. Texte, die das Paket nicht kennt, erscheinen auf Englisch. Ist die Tastatur „Polski (QWERTY)“ (Paket `kbd-pl`) installiert, schaltet das OS sie beim Wechsel auf diese Sprache an.
 
 ## Inhalt
 

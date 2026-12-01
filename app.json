@@ -2,6 +2,7 @@
   "id": "org.mosscode.lang-pl",
   "type": "lang",
   "lang": "pl",
+  "keyboard": "pl",
   "lang_name": "Polski",
   "name": "Polnisch",
   "version": "1.0.0",
