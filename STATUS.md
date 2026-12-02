@@ -1,6 +1,7 @@
 # STATUS – Sprachpaket Polnisch (`org.mosscode.lang-pl`)
 
 ## Aktueller Stand
+- Version 1.6.0: NFC-Texte (Mosscode 0.33.0: App „NFC“, Gerätetest-NFC-Prüfung, Store-Recht), maschinell übersetzt.
 - Version 1.5.0: Meshtastic-Texte (Mosscode 0.32.0: App, Dienst, Store, Funk-Einstellung), maschinell übersetzt. Davor Version 1.4.0 (für Mosscode 0.27.0 bis 0.31.0, Gate-ABI 0.14): alle 656 Texte (mit dem Leser aus OS 0.31.0, der Refresh-Art und dem Schlierentest aus OS 0.30.0, dem Gerätetest aus OS 0.29.0) von OS, eingebauten Apps und Store-Apps (Stand 30.11.2026, mit der Tastatur-Auswahl aus OS 0.28.0); schlägt das Tastaturlayout `pl` vor (Paket `kbd-pl`), das beim Wechsel auf die Sprache angeschaltet wird, wenn es installiert ist; Zusatzschriften für ą, ć, ę, ł, ń, ś, ź, ż (auch groß).
 
 ## Offene Aufgaben
